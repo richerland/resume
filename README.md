@@ -1,6 +1,13 @@
 # Resume — Richerland Medeiros
 
-Multilingual resume (pt-BR, en, es) built with LuaLaTeX from a single data source.
+AI-Native CPTO and researcher in Artificial Intelligence and Intelligent Systems, working at the intersection of applied research, software engineering, product strategy and business.
+
+- Resume: [Português](dist/resume-pt-BR.pdf) · [English](dist/resume-en.pdf) · [Español](dist/resume-es.pdf)
+- Email: [eu@richerland.com.br](mailto:eu@richerland.com.br)
+- Website: [www.richerland.com.br](https://www.richerland.com.br)
+- LinkedIn: [linkedin.com/in/richerland](https://br.linkedin.com/in/richerland)
+
+This repository holds the multilingual resume (pt-BR, en, es), built with LuaLaTeX from a single data source.
 
 ## Layout
 
