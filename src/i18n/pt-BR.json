@@ -1,0 +1,36 @@
+{
+  "locale": "pt-BR",
+  "babel": "brazilian",
+  "sections": {
+    "personal_data": "DADOS PESSOAIS",
+    "objectives": "OBJETIVOS",
+    "summary": "RESUMO",
+    "education": "FORMAÇÃO ACADÊMICA",
+    "experience": "EXPERIÊNCIA PROFISSIONAL",
+    "languages": "IDIOMAS"
+  },
+  "labels": {
+    "residence": "Residência",
+    "phone": "Telefone",
+    "reports_to": "Reporte",
+    "contribution": "Contribuição",
+    "email": "E-mail"
+  },
+  "months": [
+    "janeiro",
+    "fevereiro",
+    "março",
+    "abril",
+    "maio",
+    "junho",
+    "julho",
+    "agosto",
+    "setembro",
+    "outubro",
+    "novembro",
+    "dezembro"
+  ],
+  "date_format": "{month} de {year}",
+  "range_separator": " – ",
+  "present": "o momento"
+}

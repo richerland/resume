@@ -1,0 +1,20 @@
+[
+  {
+    "institution": "Unesp – Bauru",
+    "year": 2017,
+    "text": {
+      "pt-BR": "Mestrado em Mídia e Tecnologia, Aprendizado de Máquina com Algoritmos Estatísticos, Unesp – Bauru. 2017.",
+      "en": "Masters in Media and Technology, Machine Learning with Statistical Algorithms, Unesp – Bauru. 2017.",
+      "es": "Maestría en Medios y Tecnología, Aprendizaje Automático con Algoritmos Estadísticos, Unesp – Bauru. 2017."
+    }
+  },
+  {
+    "institution": "FATEC – Bauru",
+    "year": 2014,
+    "text": {
+      "pt-BR": "Tecnólogo em Banco de Dados, FATEC – Bauru. 2014.",
+      "en": "Graduation Database Technologist, FATEC – Bauru. 2014.",
+      "es": "Tecnólogo en Bases de Datos, FATEC – Bauru. 2014."
+    }
+  }
+]

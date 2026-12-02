@@ -1,0 +1,20 @@
+[
+  {
+    "language": "en",
+    "cefr": "C1",
+    "text": {
+      "pt-BR": "Inglês: leitura fluente, boa compreensão, boa escrita e boa conversação (CEFR: C1)",
+      "en": "English: Fluent Reading, Good Comprehension, Good Writing, Good Speech (CEFR: C1)",
+      "es": "Inglés: lectura fluida, buena comprensión, buena escritura y buena conversación (MCER: C1)"
+    }
+  },
+  {
+    "language": "es",
+    "cefr": "B2",
+    "text": {
+      "pt-BR": "Espanhol: boa leitura, boa compreensão, boa escrita e boa conversação (CEFR: B2)",
+      "en": "Spanish: Good Reading, Good Comprehension, Good Writing, Good Speech (CEFR: B2)",
+      "es": "Español: buena lectura, buena comprensión, buena escritura y buena conversación (MCER: B2)"
+    }
+  }
+]

@@ -1,0 +1,108 @@
+%-------------------------
+% One-page resume (English) for LuaLaTeX.
+%
+% Layout based on "Resume in LaTeX" by Sourabh Bajaj (MIT License),
+% https://github.com/sb2nov/resume. Content comes from data/*.json through
+% i18n/loader.lua, so it stays in sync with the full resume.
+% Build: make dist/richerland_resume_onepage.pdf
+%
+% Differences from the original layout:
+% - geometry with 0.5in margins instead of fullpage plus manual adjustments;
+% - a plain \section (small caps + rule) instead of titlesec;
+% - no glyphtounicode/\pdfgentounicode: LuaLaTeX already emits Unicode text,
+%   so the PDF stays machine readable (ATS).
+%-------------------------
+\directlua{dofile("i18n/loader.lua") resume.init("en")}
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[letterpaper,margin=0.5in]{geometry}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+\pagestyle{fancy}
+\fancyhf{} % Clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting (equivalent of the original titlesec setup)
+\renewcommand{\section}[1]{%
+  \par\vspace{4pt}{\scshape\raggedright\large #1\par}\vspace{1pt}\hrule\vspace{2pt}}
+
+%-------------------------
+% Custom commands (from the original template)
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small #1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeItemPlain}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% Plain lists emitted by resume.bullets (education, languages)
+\newenvironment{resumebullets}{\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=0pt]\small}{\end{itemize}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \textbf{\Large \directlua{resume.text("profile.name")}} &
+    \directlua{resume.label("labels.email")}: \directlua{resume.link("profile.personal_data.email", "mailto:")} \\
+  \directlua{resume.link("profile.personal_data.website", "")} &
+    \directlua{resume.label("labels.phone")}: \directlua{resume.text("profile.personal_data.phone")} \\
+  \directlua{resume.link("profile.personal_data.github", "")} &
+    \directlua{resume.link("profile.personal_data.linkedin", "")} \\
+\end{tabular*}
+
+%-----------SUMMARY-----------------
+\section{\directlua{resume.label("sections.summary")}}
+{\small \directlua{resume.text("profile.summary.0")}\par}
+
+%-----------EXPERIENCE-----------------
+\section{\directlua{resume.label("sections.experience")}}
+% Up to 2 bullets per role; roles started before 2015 show title and period only.
+% Excluded from the one-page version: Finch research manager and both J.Bueno roles.
+\directlua{resume.onepage_experience(2, 0, 2015, {"finch-research-manager", "jbm-technology-manager", "jbm-technology-coordinator"})}
+
+%-----------EDUCATION-----------------
+\section{\directlua{resume.label("sections.education")}}
+\directlua{resume.bullets("education", "text")}
+
+%-----------LANGUAGES-----------------
+\section{\directlua{resume.label("sections.languages")}}
+\directlua{resume.bullets("languages", "text")}
+
+\end{document}

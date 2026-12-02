@@ -1,0 +1,240 @@
+{
+  "name": "Richerland Medeiros",
+  "sections": {
+    "personal_data": "DATOS PERSONALES",
+    "objectives": "OBJETIVOS",
+    "summary": "RESUMEN",
+    "education": "FORMACIÓN ACADÉMICA",
+    "experience": "EXPERIENCIA PROFESIONAL",
+    "languages": "IDIOMAS"
+  },
+  "labels": {
+    "residence": "Residencia",
+    "phone": "Teléfono",
+    "reports_to": "Reporte",
+    "contribution": "Contribución"
+  },
+  "personal_data": {
+    "age_nationality": "39 años, brasileño.",
+    "marital_status": "Casado.",
+    "children": "Una hija.",
+    "residence": "Florianópolis/SC y Bauru/SP",
+    "phone": "(48) 98864-0969",
+    "email": "richerland.medeiros@unesp.br",
+    "linkedin": "https://br.linkedin.com/in/richerland"
+  },
+  "objectives": [
+    "Chief Product and Technology Officer (CPTO)",
+    "Chief Technology Officer (CTO)",
+    "Chief Product Officer (CPO)",
+    "Chief Data Officer (CDO)"
+  ],
+  "summary": [
+    "CPTO AI-Native e investigador en Inteligencia Artificial y Sistemas Inteligentes, con actuación en la intersección entre investigación aplicada, ingeniería de software, estrategia de producto y negocios. Desarrollo frameworks propios, arquitecturas agénticas y soluciones de IA, con profundidad en los fundamentos matemáticos, computacionales y arquitectónicos que las sustentan.",
+    "Mi trayectoria reúne más de 25 años de experiencia en tecnología, liderazgo de equipos multidisciplinarios y gestión de productos, proyectos y operaciones, con amplia experiencia en innovación y transformación de sistemas heredados.",
+    "Mi actuación ejecutiva es indisociable de la práctica científica y de la ingeniería. Transito entre los fundamentos de la inteligencia artificial, la construcción de tecnología y las decisiones estratégicas de negocio. Mi desafío permanente es expandir las fronteras de lo tecnológicamente posible y de lo estratégicamente oportuno, equilibrando eficiencia operativa, time-to-market y sostenibilidad del negocio."
+  ],
+  "education": [
+    {
+      "institution": "Unesp – Bauru",
+      "year": 2017,
+      "text": "Maestría en Medios y Tecnología, Aprendizaje Automático con Algoritmos Estadísticos, Unesp – Bauru. 2017."
+    },
+    {
+      "institution": "FATEC – Bauru",
+      "year": 2014,
+      "text": "Tecnólogo en Bases de Datos, FATEC – Bauru. 2014."
+    }
+  ],
+  "experience": [
+    {
+      "id": "intelipost-cto",
+      "company": "Intelipost",
+      "website": null,
+      "start": "2026-07",
+      "end": null,
+      "reports_to": null,
+      "title": "Chief Technology Officer",
+      "period": "Julio de 2026 - actualidad",
+      "work_mode": "Tiempo completo | São Paulo, Brasil | Presencial",
+      "description": [
+        "Responsable de la estrategia tecnológica de la empresa, alineando ingeniería, arquitectura, datos, seguridad, plataforma y producto para sostener la escala operativa futura y la transición hacia una empresa AI-native."
+      ],
+      "contribution": null,
+      "highlights": [
+        "Lidero la agenda de transformación AI-native, incorporando inteligencia artificial al desarrollo de productos, a las operaciones de la plataforma, a la toma de decisiones y a la atención al cliente.",
+        "Conduzco la integración planificada de agentes autónomos en el sistema de gestión de transporte (TMS), diseñados para interpretar contextos logísticos, ejecutar tareas, detectar desvíos operativos y coordinar procesos.",
+        "Defino el enfoque para ampliar progresivamente la autonomía de los agentes, manteniendo seguridad, observabilidad y gobernanza.",
+        "Impulso la modernización de la plataforma y la evolución arquitectónica para sostener el crecimiento operativo proyectado.",
+        "Avanzo en el uso estructurado de IA en los flujos internos para reducir el trabajo manual y apoyar las decisiones de los equipos, fomentando una cultura de innovación."
+      ],
+      "source_note": "Fuente: TI INSIDE Online, 7 de agosto de 2026; texto del artículo proporcionado por Richerland Medeiros. Describe el mandato y los frentes anunciados, no resultados de entrega verificados."
+    },
+    {
+      "id": "d4u-cto",
+      "company": "D4U Immigration",
+      "website": null,
+      "start": "2025-09",
+      "end": "2026-06",
+      "reports_to": null,
+      "title": "Chief Technology Officer",
+      "period": "Septiembre de 2025 - junio de 2026",
+      "work_mode": "Tiempo completo | Boca Raton, Florida, Estados Unidos | Remoto",
+      "description": [
+        "D4U Immigration es una de las principales empresas de movilidad global de América Latina, fundada en 2015 y especializada en la planificación y ejecución de proyectos internacionales para personas y familias que desean vivir, trabajar, visitar o invertir en el exterior. La empresa actúa con enfoque estratégico, organización documental rigurosa y soporte administrativo estructurado, garantizando trayectorias más claras, seguras y eficientes.",
+        "Con presencia y cobertura de atención en regiones estratégicas como Estados Unidos, Europa y Dubái, D4U ofrece un ecosistema integrado de soluciones de movilidad, pensado para distintos perfiles, objetivos y etapas del proceso internacional. A lo largo de su trayectoria, D4U Immigration ya ha atendido a más de 16.000 beneficiarios."
+      ],
+      "contribution": "Lideré la estrategia de adopción de IA de la empresa y el desarrollo de una plataforma propia de IA agéntica para la orquestación inteligente de flujos de trabajo, la generación de insights estratégicos y la producción automatizada de textos. Con foco en la integración de la inteligencia artificial en las operaciones y en los procesos de decisión del negocio, establecí las bases tecnológicas para operaciones AI-native escalables.",
+      "highlights": [],
+      "source_note": null
+    },
+    {
+      "id": "pixeon-cpto",
+      "company": "Pixeon",
+      "website": "www.pixeon.com",
+      "start": "2021-03",
+      "end": "2025-08",
+      "reports_to": "CEO",
+      "title": "Chief Product and Technology Officer (CPTO)",
+      "period": "Marzo de 2021 - agosto de 2025",
+      "work_mode": null,
+      "description": [],
+      "contribution": "Aceleramos la adopción de inteligencia artificial de vanguardia, creamos un ecosistema de transformación digital y posibilitamos la modernización de todo un portafolio de soluciones, ayudando a consolidar una tesis de inversión en tecnología para la salud brasileña. Además, sostuvimos la atención a más de 3.000 clientes, estabilizando y reduciendo los costos de productos heredados mediante nuevas ofertas escalables y aumentando los ingresos de las soluciones SaaS.",
+      "highlights": [
+        "Lideré equipos multidisciplinarios de más de 200 personas, dedicados a la modernización de sistemas heredados, a nuevos productos y a la adopción de prácticas ágiles y escalables.",
+        "Responsable de conducir el proceso de adopción de inteligencia artificial en productos nuevos y heredados.",
+        "Responsable del desarrollo del modelo de negocio, de la gestión de P&L (resultados) y de la supervisión de las operaciones.",
+        "Responsable de la concepción, planificación y ejecución de proyectos de aprendizaje automático para texto, imágenes y datos estructurados.",
+        "Responsable de la definición del modelo de negocio y del marketing de los productos SaaS.",
+        "Supervisé las iniciativas de tecnología y de jornada digital."
+      ],
+      "source_note": null
+    },
+    {
+      "id": "pixeon-cdo",
+      "company": "Pixeon",
+      "website": "www.pixeon.com",
+      "start": "2019-07",
+      "end": "2025-08",
+      "reports_to": "CEO",
+      "title": "Chief Data Officer",
+      "period": "Julio de 2019 - agosto de 2025",
+      "work_mode": null,
+      "description": [],
+      "contribution": null,
+      "highlights": [
+        "Responsable de conducir el proceso de adopción de inteligencia artificial en productos nuevos y heredados.",
+        "Responsable de la concepción, planificación y ejecución de proyectos de aprendizaje automático para texto, imágenes y datos estructurados.",
+        "Responsable de la definición del modelo de negocio y del marketing de los productos SaaS.",
+        "Fuerte actuación como científico jefe, con foco en la investigación y el desarrollo de técnicas y enfoques de Inteligencia Artificial."
+      ],
+      "source_note": null
+    },
+    {
+      "id": "softplan-chief-data-scientist",
+      "company": "Softplan",
+      "website": "www.softplan.com.br",
+      "start": "2017-06",
+      "end": "2019-09",
+      "reports_to": "CIO",
+      "title": "Chief Data Scientist",
+      "period": "Junio de 2017 - septiembre de 2019",
+      "work_mode": null,
+      "description": [],
+      "contribution": "Estructuramos y condujimos el proceso de adopción de inteligencia artificial en las soluciones heredadas y creamos soluciones basadas en datos, fortaleciendo ofertas y generando nuevos negocios. También trabajamos activamente en la cultura de la empresa y, junto a los desarrolladores, en el uso de herramientas y enfoques de inteligencia artificial más allá del hype, de forma progresiva y consistente.",
+      "highlights": [
+        "Responsable de conducir el proceso de adopción de inteligencia artificial en productos nuevos y heredados.",
+        "Responsable de la definición del modelo de negocio y del marketing de los productos SaaS.",
+        "Responsable de la división de Investigación y Desarrollo, con más de 35 desarrolladores e investigadores, enfocada en innovación. Gestión de equipos multidisciplinarios en proyectos de inteligencia artificial y Big Data.",
+        "Actuación como científico jefe, con foco en la investigación y el desarrollo de técnicas y enfoques de Inteligencia Artificial.",
+        "Uso de técnicas de computación cognitiva orientadas al procesamiento de lenguaje natural, con análisis semántico y pragmático textual."
+      ],
+      "source_note": null
+    },
+    {
+      "id": "finch-cto",
+      "company": "Finch Soluções",
+      "website": "www.finchsolucoes.com.br",
+      "start": "2015-08",
+      "end": "2017-04",
+      "reports_to": "CEO",
+      "title": "Chief Technology Officer",
+      "period": "Agosto de 2015 - abril de 2017",
+      "work_mode": null,
+      "description": [],
+      "contribution": "Desarrollamos un negocio prometedor a partir de una idea transformadora. Aplicamos al ámbito jurídico técnicas de inteligencia artificial comunes en la biomedicina, ayudando a transformar todo un mercado. Tuve la oportunidad de acumular experiencias amplias, desde investigador jefe e ideador hasta funciones comerciales y ejecutivas. Tuve el privilegio de vender y entregar al Banco Itaú el primer proyecto de inteligencia artificial del mercado jurídico en Brasil.",
+      "highlights": [
+        "Responsable de la división de Investigación y Desarrollo, con más de 150 colaboradores, enfocada en innovación. Gestión de equipos multidisciplinarios en proyectos de inteligencia artificial y Big Data.",
+        "Actuación como científico jefe, con foco en la investigación y el desarrollo de técnicas y enfoques de Inteligencia Artificial.",
+        "Uso de técnicas de computación cognitiva orientadas al procesamiento de lenguaje natural, con análisis semántico y pragmático textual.",
+        "Desarrollo de algoritmos para el descubrimiento de patrones y fenómenos estadísticos."
+      ],
+      "source_note": null
+    },
+    {
+      "id": "finch-research-manager",
+      "company": "Finch Soluções",
+      "website": "www.finchsolucoes.com.br",
+      "start": "2013-11",
+      "end": "2015-07",
+      "reports_to": null,
+      "title": "Gerente de Investigación e Innovación",
+      "period": "Noviembre de 2013 – julio de 2015",
+      "work_mode": null,
+      "description": [],
+      "contribution": null,
+      "highlights": [
+        "Investigación y desarrollo de técnicas y algoritmos de procesamiento de lenguaje natural para tareas de extracción, clasificación y resumen de textos en el contexto jurídico.",
+        "Uso de herramientas como R, MATLAB, Stata y SPSS, y de bibliotecas como Jama, OpenNLP y Deeplearning4j, entre otras.",
+        "Uso de técnicas y enfoques de procesamiento distribuido con frameworks como Hadoop y Spark, o mediante investigación aplicada y desarrollo de nuevos paradigmas de distribución del procesamiento (ejemplo: N-Body)."
+      ],
+      "source_note": null
+    },
+    {
+      "id": "jbm-technology-manager",
+      "company": "J.Bueno e Mandaliti Sociedade de Advogados",
+      "website": "www.jbmlaw.com.br",
+      "start": "2012-09",
+      "end": "2013-11",
+      "reports_to": null,
+      "title": "Gerente de Tecnología",
+      "period": "Septiembre de 2012 – noviembre de 2013",
+      "work_mode": null,
+      "description": [],
+      "contribution": null,
+      "highlights": [
+        "Gestión de proyectos, coordinación de equipos y análisis y desarrollo de nuevas tecnologías."
+      ],
+      "source_note": null
+    },
+    {
+      "id": "jbm-technology-coordinator",
+      "company": "J.Bueno e Mandaliti Sociedade de Advogados",
+      "website": "www.jbmlaw.com.br",
+      "start": "2007-09",
+      "end": "2012-09",
+      "reports_to": null,
+      "title": "Coordinador de Tecnología",
+      "period": "Septiembre de 2007 – septiembre de 2012",
+      "work_mode": null,
+      "description": [],
+      "contribution": null,
+      "highlights": [
+        "Gestión de proyectos, coordinación de equipos y análisis y desarrollo de nuevas tecnologías."
+      ],
+      "source_note": null
+    }
+  ],
+  "languages": [
+    {
+      "language": "en",
+      "cefr": "C1",
+      "text": "Inglés: lectura fluida, buena comprensión, buena escritura y buena conversación (MCER: C1)"
+    },
+    {
+      "language": "es",
+      "cefr": "B2",
+      "text": "Español: buena lectura, buena comprensión, buena escritura y buena conversación (MCER: B2)"
+    }
+  ]
+}

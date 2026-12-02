@@ -1,0 +1,36 @@
+{
+  "locale": "es",
+  "babel": "spanish",
+  "sections": {
+    "personal_data": "DATOS PERSONALES",
+    "objectives": "OBJETIVOS",
+    "summary": "RESUMEN",
+    "education": "FORMACIÓN ACADÉMICA",
+    "experience": "EXPERIENCIA PROFESIONAL",
+    "languages": "IDIOMAS"
+  },
+  "labels": {
+    "residence": "Residencia",
+    "phone": "Teléfono",
+    "reports_to": "Reporte",
+    "contribution": "Contribución",
+    "email": "Correo electrónico"
+  },
+  "months": [
+    "enero",
+    "febrero",
+    "marzo",
+    "abril",
+    "mayo",
+    "junio",
+    "julio",
+    "agosto",
+    "septiembre",
+    "octubre",
+    "noviembre",
+    "diciembre"
+  ],
+  "date_format": "{month} de {year}",
+  "range_separator": " – ",
+  "present": "actualidad"
+}

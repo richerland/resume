@@ -1,0 +1,53 @@
+{
+  "name": "Richerland Medeiros",
+  "personal_data": {
+    "age_nationality": {
+      "pt-BR": "39 anos, brasileiro.",
+      "en": "39 years old, Brazilian.",
+      "es": "39 años, brasileño."
+    },
+    "marital_status": {
+      "pt-BR": "Casado.",
+      "en": "Married.",
+      "es": "Casado."
+    },
+    "children": {
+      "pt-BR": "Uma filha.",
+      "en": "One daughter.",
+      "es": "Una hija."
+    },
+    "residence": {
+      "pt-BR": "Florianópolis/SC e Bauru/SP",
+      "en": "Florianópolis/SC and Bauru/SP",
+      "es": "Florianópolis/SC y Bauru/SP"
+    },
+    "phone": "(48) 98864-0969",
+    "email": "eu@richerland.com.br",
+    "linkedin": "https://br.linkedin.com/in/richerland",
+    "website": "https://www.richerland.com.br",
+    "github": "https://github.com/richerland/resume"
+  },
+  "objectives": [
+    "Chief Product and Technology Officer (CPTO)",
+    "Chief Technology Officer (CTO)",
+    "Chief Product Officer (CPO)",
+    "Chief Data Officer (CDO)"
+  ],
+  "summary": [
+    {
+      "pt-BR": "CPTO AI-Native e pesquisador em Inteligência Artificial e Sistemas Inteligentes, com atuação na interseção entre pesquisa aplicada, engenharia de software, estratégia de produto e negócios. Desenvolvo frameworks próprios, arquiteturas agênticas e soluções de IA, com profundidade nos fundamentos matemáticos, computacionais e arquiteturais que as sustentam.",
+      "en": "AI-Native CPTO and researcher in Artificial Intelligence and Intelligent Systems, working at the intersection of applied research, software engineering, product strategy and business. I develop proprietary frameworks, agentic architectures and AI solutions, with depth in the mathematical, computational and architectural foundations that support them.",
+      "es": "CPTO AI-Native e investigador en Inteligencia Artificial y Sistemas Inteligentes, con actuación en la intersección entre investigación aplicada, ingeniería de software, estrategia de producto y negocios. Desarrollo frameworks propios, arquitecturas agénticas y soluciones de IA, con profundidad en los fundamentos matemáticos, computacionales y arquitectónicos que las sustentan."
+    },
+    {
+      "pt-BR": "Minha trajetória reúne mais de 25 anos de experiência em tecnologia, liderança de equipes multidisciplinares, gestão de produtos, projetos e operações, com ampla experiência em inovação e transformação de sistemas legados.",
+      "en": "My career brings together more than 25 years of experience in technology, leadership of multidisciplinary teams, and management of products, projects and operations, with extensive experience in innovation and the transformation of legacy systems.",
+      "es": "Mi trayectoria reúne más de 25 años de experiencia en tecnología, liderazgo de equipos multidisciplinarios y gestión de productos, proyectos y operaciones, con amplia experiencia en innovación y transformación de sistemas heredados."
+    },
+    {
+      "pt-BR": "Minha atuação executiva é indissociável da prática científica e da engenharia. Transito entre os fundamentos da inteligência artificial, a construção de tecnologia e as decisões estratégicas de negócio. Meu desafio permanente é expandir as fronteiras do que é tecnologicamente possível e do que é estrategicamente oportuno, equilibrando eficiência operacional, time-to-market e sustentabilidade do negócio.",
+      "en": "My executive work is inseparable from scientific practice and engineering. I move between the foundations of artificial intelligence, the building of technology and strategic business decisions. My ongoing challenge is to expand the frontiers of what is technologically possible and what is strategically opportune, balancing operational efficiency, time-to-market and business sustainability.",
+      "es": "Mi actuación ejecutiva es indisociable de la práctica científica y de la ingeniería. Transito entre los fundamentos de la inteligencia artificial, la construcción de tecnología y las decisiones estratégicas de negocio. Mi desafío permanente es expandir las fronteras de lo tecnológicamente posible y de lo estratégicamente oportuno, equilibrando eficiencia operativa, time-to-market y sostenibilidad del negocio."
+    }
+  ]
+}

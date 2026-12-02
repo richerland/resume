@@ -1,0 +1,36 @@
+{
+  "locale": "en",
+  "babel": "english",
+  "sections": {
+    "personal_data": "PERSONAL DATA",
+    "objectives": "OBJECTIVES",
+    "summary": "SUMMARY",
+    "education": "EDUCATIONAL BACKGROUND",
+    "experience": "WORK EXPERIENCE",
+    "languages": "LANGUAGES"
+  },
+  "labels": {
+    "residence": "Residence",
+    "phone": "Phone",
+    "reports_to": "Report",
+    "contribution": "Contribution",
+    "email": "Email"
+  },
+  "months": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+  ],
+  "date_format": "{month} {year}",
+  "range_separator": " – ",
+  "present": "Present"
+}

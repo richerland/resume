@@ -1,0 +1,362 @@
+[
+  {
+    "id": "intelipost-cto",
+    "company": "Intelipost",
+    "website": null,
+    "start": "2026-07",
+    "end": null,
+    "reports_to": null,
+    "title": {
+      "pt-BR": "Chief Technology Officer",
+      "en": "Chief Technology Officer",
+      "es": "Chief Technology Officer"
+    },
+    "work_mode": {
+      "pt-BR": "Tempo integral | São Paulo, Brasil | Presencial",
+      "en": "Full-time | São Paulo, Brazil | On-site",
+      "es": "Tiempo completo | São Paulo, Brasil | Presencial"
+    },
+    "description": [
+      {
+        "pt-BR": "Responsável pela estratégia de tecnologia da empresa, alinhando engenharia, arquitetura, dados, segurança, plataforma e produto para sustentar a escala operacional futura e a transição para uma empresa AI-native.",
+        "en": "Responsible for the company's technology strategy, aligning engineering, architecture, data, security, platform and product to support future operational scale and the transition to an AI-native company.",
+        "es": "Responsable de la estrategia tecnológica de la empresa, alineando ingeniería, arquitectura, datos, seguridad, plataforma y producto para sostener la escala operativa futura y la transición hacia una empresa AI-native."
+      }
+    ],
+    "contribution": null,
+    "highlights": [
+      {
+        "pt-BR": "Lidero a agenda de transformação AI-native, incorporando inteligência artificial ao desenvolvimento de produtos, às operações da plataforma, à tomada de decisão e ao atendimento ao cliente.",
+        "en": "Lead the AI-native transformation agenda, embedding artificial intelligence into product development, platform operations, decision-making and customer service.",
+        "es": "Lidero la agenda de transformación AI-native, incorporando inteligencia artificial al desarrollo de productos, a las operaciones de la plataforma, a la toma de decisiones y a la atención al cliente."
+      },
+      {
+        "pt-BR": "Conduzo a integração planejada de agentes autônomos ao sistema de gestão de transportes (TMS), projetados para interpretar contextos logísticos, executar tarefas, detectar desvios operacionais e coordenar processos.",
+        "en": "Guide the planned integration of autonomous agents into the transportation management system (TMS), designed to interpret logistics contexts, execute tasks, detect operational deviations and coordinate processes.",
+        "es": "Conduzco la integración planificada de agentes autónomos en el sistema de gestión de transporte (TMS), diseñados para interpretar contextos logísticos, ejecutar tareas, detectar desvíos operativos y coordinar procesos."
+      },
+      {
+        "pt-BR": "Defino a abordagem para ampliar progressivamente a autonomia dos agentes, mantendo segurança, observabilidade e governança.",
+        "en": "Define the approach to progressively increasing agent autonomy while maintaining security, observability and governance.",
+        "es": "Defino el enfoque para ampliar progresivamente la autonomía de los agentes, manteniendo seguridad, observabilidad y gobernanza."
+      },
+      {
+        "pt-BR": "Impulsiono a modernização da plataforma e a evolução arquitetural para sustentar o crescimento operacional projetado.",
+        "en": "Drive platform modernization and architectural evolution to support projected operational growth.",
+        "es": "Impulso la modernización de la plataforma y la evolución arquitectónica para sostener el crecimiento operativo proyectado."
+      },
+      {
+        "pt-BR": "Avanço o uso estruturado de IA nos fluxos internos para reduzir trabalho manual e apoiar as decisões das equipes, fomentando uma cultura de inovação.",
+        "en": "Advance the structured use of AI in internal workflows to reduce manual work and support team decisions, while fostering a culture of innovation.",
+        "es": "Avanzo en el uso estructurado de IA en los flujos internos para reducir el trabajo manual y apoyar las decisiones de los equipos, fomentando una cultura de innovación."
+      }
+    ],
+    "source_note": {
+      "pt-BR": "Fonte: TI INSIDE Online, 7 de agosto de 2026; texto do artigo fornecido por Richerland Medeiros. Descreve o mandato e as frentes anunciadas, não resultados de entrega verificados.",
+      "en": "Source: TI INSIDE Online, August 7, 2026; article text provided by Richerland Medeiros. Describes the announced mandate and workstreams, not verified delivery outcomes.",
+      "es": "Fuente: TI INSIDE Online, 7 de agosto de 2026; texto del artículo proporcionado por Richerland Medeiros. Describe el mandato y los frentes anunciados, no resultados de entrega verificados."
+    }
+  },
+  {
+    "id": "d4u-cto",
+    "company": "D4U Immigration",
+    "website": null,
+    "start": "2025-09",
+    "end": "2026-06",
+    "reports_to": null,
+    "title": {
+      "pt-BR": "Chief Technology Officer",
+      "en": "Chief Technology Officer",
+      "es": "Chief Technology Officer"
+    },
+    "work_mode": {
+      "pt-BR": "Tempo integral | Boca Raton, Flórida, Estados Unidos | Remoto",
+      "en": "Full-time | Boca Raton, Florida, United States | Remote",
+      "es": "Tiempo completo | Boca Raton, Florida, Estados Unidos | Remoto"
+    },
+    "description": [
+      {
+        "pt-BR": "A D4U Immigration é uma das principais empresas de mobilidade global da América Latina, fundada em 2015 e especializada no planejamento e na execução de projetos internacionais para pessoas e famílias que desejam morar, trabalhar, visitar ou investir no exterior. A empresa atua com foco estratégico, organização documental rigorosa e suporte administrativo estruturado, garantindo jornadas mais claras, seguras e eficientes.",
+        "en": "D4U Immigration is one of the leading global mobility companies in Latin America, founded in 2015, specializing in the planning and execution of international projects for individuals and families who want to live, work, visit, or invest abroad. The company operates with a strategic focus, rigorous document organization, and structured administrative support, ensuring clearer, safer, and more efficient journeys.",
+        "es": "D4U Immigration es una de las principales empresas de movilidad global de América Latina, fundada en 2015 y especializada en la planificación y ejecución de proyectos internacionales para personas y familias que desean vivir, trabajar, visitar o invertir en el exterior. La empresa actúa con enfoque estratégico, organización documental rigurosa y soporte administrativo estructurado, garantizando trayectorias más claras, seguras y eficientes."
+      },
+      {
+        "pt-BR": "Com presença e cobertura de atendimento em regiões estratégicas como Estados Unidos, Europa e Dubai, a D4U oferece um ecossistema integrado de soluções de mobilidade, pensado para diferentes perfis, objetivos e etapas do processo internacional. Ao longo de sua trajetória, a D4U Immigration já atendeu mais de 16.000 beneficiários.",
+        "en": "With a presence and service coverage in strategic regions such as the United States, Europe, and Dubai, D4U offers an integrated ecosystem of mobility solutions designed to support different profiles, goals, and stages of the international process. Throughout its trajectory, D4U Immigration has already assisted more than 16,000 beneficiaries.",
+        "es": "Con presencia y cobertura de atención en regiones estratégicas como Estados Unidos, Europa y Dubái, D4U ofrece un ecosistema integrado de soluciones de movilidad, pensado para distintos perfiles, objetivos y etapas del proceso internacional. A lo largo de su trayectoria, D4U Immigration ya ha atendido a más de 16.000 beneficiarios."
+      }
+    ],
+    "contribution": {
+      "pt-BR": "Liderei a estratégia de adoção de IA da empresa e o desenvolvimento de uma plataforma proprietária de IA agêntica para orquestração inteligente de fluxos de trabalho, geração de insights estratégicos e produção automatizada de textos. Com foco na integração da inteligência artificial às operações e aos processos de decisão do negócio, estabeleci as bases tecnológicas para operações AI-native escaláveis.",
+      "en": "Led the company's AI adoption strategy and the development of a proprietary agentic AI platform for intelligent workflow orchestration, strategic insight generation, and automated text production. Focused on integrating artificial intelligence into business operations and decision-making processes, establishing the technological foundations for scalable AI-native operations.",
+      "es": "Lideré la estrategia de adopción de IA de la empresa y el desarrollo de una plataforma propia de IA agéntica para la orquestación inteligente de flujos de trabajo, la generación de insights estratégicos y la producción automatizada de textos. Con foco en la integración de la inteligencia artificial en las operaciones y en los procesos de decisión del negocio, establecí las bases tecnológicas para operaciones AI-native escalables."
+    },
+    "highlights": [],
+    "source_note": null
+  },
+  {
+    "id": "pixeon-cpto",
+    "company": "Pixeon",
+    "website": "www.pixeon.com",
+    "start": "2021-03",
+    "end": "2025-08",
+    "reports_to": "CEO",
+    "title": {
+      "pt-BR": "Chief Product and Technology Officer (CPTO)",
+      "en": "Chief Product and Technology Officer (CPTO)",
+      "es": "Chief Product and Technology Officer (CPTO)"
+    },
+    "work_mode": null,
+    "description": [],
+    "contribution": {
+      "pt-BR": "Aceleramos a adoção de inteligência artificial de ponta, criamos um ecossistema de transformação digital e viabilizamos a modernização de todo um portfólio de soluções, ajudando a consolidar uma tese de investimento em tecnologia para a saúde brasileira. Além disso, sustentamos o atendimento a mais de 3.000 clientes, estabilizando e reduzindo custos de produtos legados por meio de novas ofertas escaláveis e aumentando a receita das soluções SaaS.",
+      "en": "We accelerated the adoption of cutting-edge artificial intelligence, created a digital transformation ecosystem, and enabled the modernization of an entire repertoire of solutions, helping to consolidate an investment thesis in technology for Brazilian healthcare. Additionally, we provided sustained support for over 3,000 clients, stabilizing and reducing costs of legacy products through the creation of new scalable offerings, thereby increasing the revenue of SaaS solutions.",
+      "es": "Aceleramos la adopción de inteligencia artificial de vanguardia, creamos un ecosistema de transformación digital y posibilitamos la modernización de todo un portafolio de soluciones, ayudando a consolidar una tesis de inversión en tecnología para la salud brasileña. Además, sostuvimos la atención a más de 3.000 clientes, estabilizando y reduciendo los costos de productos heredados mediante nuevas ofertas escalables y aumentando los ingresos de las soluciones SaaS."
+    },
+    "highlights": [
+      {
+        "pt-BR": "Liderei equipes multidisciplinares com mais de 200 pessoas, dedicadas à modernização de sistemas legados, a novos produtos e à adoção de práticas ágeis e escaláveis.",
+        "en": "Led multidisciplinary teams of more than 200 people, dedicated to the modernization of legacy systems, new products and the adoption of agile and scalable practices.",
+        "es": "Lideré equipos multidisciplinarios de más de 200 personas, dedicados a la modernización de sistemas heredados, a nuevos productos y a la adopción de prácticas ágiles y escalables."
+      },
+      {
+        "pt-BR": "Responsável por conduzir o processo de adoção de inteligência artificial em produtos novos e legados.",
+        "en": "Responsible for guiding the artificial intelligence adoption process for new and legacy products.",
+        "es": "Responsable de conducir el proceso de adopción de inteligencia artificial en productos nuevos y heredados."
+      },
+      {
+        "pt-BR": "Responsável pelo desenvolvimento do modelo de negócio, pela gestão de P&L (resultado) e pela supervisão das operações.",
+        "en": "Accountable for developing the business model, managing Profit & Loss (P&L), and overseeing operations.",
+        "es": "Responsable del desarrollo del modelo de negocio, de la gestión de P&L (resultados) y de la supervisión de las operaciones."
+      },
+      {
+        "pt-BR": "Responsável pela concepção, planejamento e execução de projetos de aprendizado de máquina para texto, imagens e dados estruturados.",
+        "en": "Responsible for the conception, planning and execution of machine learning projects for text, images and structured data.",
+        "es": "Responsable de la concepción, planificación y ejecución de proyectos de aprendizaje automático para texto, imágenes y datos estructurados."
+      },
+      {
+        "pt-BR": "Responsável pela definição do modelo de negócio e pelo marketing dos produtos SaaS.",
+        "en": "Responsible for defining the business model and marketing of SaaS products.",
+        "es": "Responsable de la definición del modelo de negocio y del marketing de los productos SaaS."
+      },
+      {
+        "pt-BR": "Supervisionei as iniciativas de tecnologia e de jornada digital.",
+        "en": "Oversaw technology and digital journey initiatives.",
+        "es": "Supervisé las iniciativas de tecnología y de jornada digital."
+      }
+    ],
+    "source_note": null
+  },
+  {
+    "id": "pixeon-cdo",
+    "company": "Pixeon",
+    "website": "www.pixeon.com",
+    "start": "2019-07",
+    "end": "2025-08",
+    "reports_to": "CEO",
+    "title": {
+      "pt-BR": "Chief Data Officer",
+      "en": "Chief Data Officer",
+      "es": "Chief Data Officer"
+    },
+    "work_mode": null,
+    "description": [],
+    "contribution": null,
+    "highlights": [
+      {
+        "pt-BR": "Responsável por conduzir o processo de adoção de inteligência artificial em produtos novos e legados.",
+        "en": "Responsible for guiding the artificial intelligence adoption process for new and legacy products.",
+        "es": "Responsable de conducir el proceso de adopción de inteligencia artificial en productos nuevos y heredados."
+      },
+      {
+        "pt-BR": "Responsável pela concepção, planejamento e execução de projetos de aprendizado de máquina para texto, imagens e dados estruturados.",
+        "en": "Responsible for the conception, planning and execution of machine learning projects for text, images and structured data.",
+        "es": "Responsable de la concepción, planificación y ejecución de proyectos de aprendizaje automático para texto, imágenes y datos estructurados."
+      },
+      {
+        "pt-BR": "Responsável pela definição do modelo de negócio e pelo marketing dos produtos SaaS.",
+        "en": "Responsible for defining the business model and marketing of SaaS products.",
+        "es": "Responsable de la definición del modelo de negocio y del marketing de los productos SaaS."
+      },
+      {
+        "pt-BR": "Forte atuação como cientista-chefe, com foco em pesquisa e desenvolvimento de técnicas e abordagens de Inteligência Artificial.",
+        "en": "Strong performance as chief scientist focused on research and development of techniques and approaches with the use of Artificial Intelligence.",
+        "es": "Fuerte actuación como científico jefe, con foco en la investigación y el desarrollo de técnicas y enfoques de Inteligencia Artificial."
+      }
+    ],
+    "source_note": null
+  },
+  {
+    "id": "softplan-chief-data-scientist",
+    "company": "Softplan",
+    "website": "www.softplan.com.br",
+    "start": "2017-06",
+    "end": "2019-09",
+    "reports_to": "CIO",
+    "title": {
+      "pt-BR": "Chief Data Scientist",
+      "en": "Chief Data Scientist",
+      "es": "Chief Data Scientist"
+    },
+    "work_mode": null,
+    "description": [],
+    "contribution": {
+      "pt-BR": "Estruturamos e conduzimos o processo de adoção de inteligência artificial nas soluções legadas e criamos soluções orientadas a dados, fortalecendo ofertas e gerando novos negócios. Também trabalhamos ativamente a cultura da empresa e, com os desenvolvedores, o uso de ferramentas e abordagens de inteligência artificial além do hype, de forma progressiva e consistente.",
+      "en": "We structured and guided the process of adopting artificial intelligence for legacy solutions and created data-driven solutions, strengthening offerings and creating new businesses. Furthermore, we actively worked on the company culture and with developers to use artificial intelligence tools and approaches beyond the hype, in a progressive and consistent manner.",
+      "es": "Estructuramos y condujimos el proceso de adopción de inteligencia artificial en las soluciones heredadas y creamos soluciones basadas en datos, fortaleciendo ofertas y generando nuevos negocios. También trabajamos activamente en la cultura de la empresa y, junto a los desarrolladores, en el uso de herramientas y enfoques de inteligencia artificial más allá del hype, de forma progresiva y consistente."
+    },
+    "highlights": [
+      {
+        "pt-BR": "Responsável por conduzir o processo de adoção de inteligência artificial em produtos novos e legados.",
+        "en": "Responsible for guiding the artificial intelligence adoption process for new and legacy products.",
+        "es": "Responsable de conducir el proceso de adopción de inteligencia artificial en productos nuevos y heredados."
+      },
+      {
+        "pt-BR": "Responsável pela definição do modelo de negócio e pelo marketing dos produtos SaaS.",
+        "en": "Responsible for defining the business model and marketing of SaaS products.",
+        "es": "Responsable de la definición del modelo de negocio y del marketing de los productos SaaS."
+      },
+      {
+        "pt-BR": "Responsável pela divisão de Pesquisa e Desenvolvimento, com mais de 35 desenvolvedores e pesquisadores, focada em inovação. Gestão de equipes multidisciplinares em projetos de inteligência artificial e Big Data.",
+        "en": "Responsible for the Research and Development division, with over 35 developers and researchers, focused on innovation. Management of multidisciplinary teams focused on artificial intelligence and Big Data projects.",
+        "es": "Responsable de la división de Investigación y Desarrollo, con más de 35 desarrolladores e investigadores, enfocada en innovación. Gestión de equipos multidisciplinarios en proyectos de inteligencia artificial y Big Data."
+      },
+      {
+        "pt-BR": "Atuação como cientista-chefe, com foco em pesquisa e desenvolvimento de técnicas e abordagens de Inteligência Artificial.",
+        "en": "Performing as chief scientist focused on research and development of techniques and approaches with the use of Artificial Intelligence.",
+        "es": "Actuación como científico jefe, con foco en la investigación y el desarrollo de técnicas y enfoques de Inteligencia Artificial."
+      },
+      {
+        "pt-BR": "Uso de técnicas de computação cognitiva voltadas ao processamento de linguagem natural, com análise semântica e pragmática textual.",
+        "en": "Use of cognitive computing techniques aimed at natural language processing with the use of semantic and textual pragmatic analysis.",
+        "es": "Uso de técnicas de computación cognitiva orientadas al procesamiento de lenguaje natural, con análisis semántico y pragmático textual."
+      }
+    ],
+    "source_note": null
+  },
+  {
+    "id": "finch-cto",
+    "company": "Finch Soluções",
+    "website": "www.finchsolucoes.com.br",
+    "start": "2015-08",
+    "end": "2017-04",
+    "reports_to": "CEO",
+    "title": {
+      "pt-BR": "Chief Technology Officer",
+      "en": "Chief Technology Officer",
+      "es": "Chief Technology Officer"
+    },
+    "work_mode": null,
+    "description": [],
+    "contribution": {
+      "pt-BR": "Desenvolvemos um negócio promissor a partir de uma ideia transformadora. Aplicamos ao direito técnicas de inteligência artificial comuns na biomedicina, ajudando a transformar todo um mercado. Tive a oportunidade de acumular experiências amplas, de pesquisador-chefe e idealizador a funções comerciais e executivas. Tive o privilégio de vender e entregar ao Banco Itaú o primeiro projeto de inteligência artificial do mercado jurídico no Brasil.",
+      "en": "We developed a promising business through a transformative idea. We applied artificial intelligence commonly used in biomedicine to the legal field, thereby helping to transform an entire market. I had the opportunity to gain a wide range of experiences, from being the chief researcher and ideator to sales and executive roles. I had the privilege of selling and delivering the first artificial intelligence project for the legal market in Brazil to Banco Itaú.",
+      "es": "Desarrollamos un negocio prometedor a partir de una idea transformadora. Aplicamos al ámbito jurídico técnicas de inteligencia artificial comunes en la biomedicina, ayudando a transformar todo un mercado. Tuve la oportunidad de acumular experiencias amplias, desde investigador jefe e ideador hasta funciones comerciales y ejecutivas. Tuve el privilegio de vender y entregar al Banco Itaú el primer proyecto de inteligencia artificial del mercado jurídico en Brasil."
+    },
+    "highlights": [
+      {
+        "pt-BR": "Responsável pela divisão de Pesquisa e Desenvolvimento, com mais de 150 colaboradores, focada em inovação. Gestão de equipes multidisciplinares em projetos de inteligência artificial e Big Data.",
+        "en": "Responsible for the Research and Development division, with over 150 employees, focused on innovation. Management of multidisciplinary teams focused on artificial intelligence and Big Data projects.",
+        "es": "Responsable de la división de Investigación y Desarrollo, con más de 150 colaboradores, enfocada en innovación. Gestión de equipos multidisciplinarios en proyectos de inteligencia artificial y Big Data."
+      },
+      {
+        "pt-BR": "Atuação como cientista-chefe, com foco em pesquisa e desenvolvimento de técnicas e abordagens de Inteligência Artificial.",
+        "en": "Performing as chief scientist focused on research and development of techniques and approaches with the use of Artificial Intelligence.",
+        "es": "Actuación como científico jefe, con foco en la investigación y el desarrollo de técnicas y enfoques de Inteligencia Artificial."
+      },
+      {
+        "pt-BR": "Uso de técnicas de computação cognitiva voltadas ao processamento de linguagem natural, com análise semântica e pragmática textual.",
+        "en": "Use of cognitive computing techniques aimed at natural language processing with the use of semantic and textual pragmatic analysis.",
+        "es": "Uso de técnicas de computación cognitiva orientadas al procesamiento de lenguaje natural, con análisis semántico y pragmático textual."
+      },
+      {
+        "pt-BR": "Desenvolvimento de algoritmos para descoberta de padrões e fenômenos estatísticos.",
+        "en": "Development of algorithms to discover patterns and statistical phenomena.",
+        "es": "Desarrollo de algoritmos para el descubrimiento de patrones y fenómenos estadísticos."
+      }
+    ],
+    "source_note": null
+  },
+  {
+    "id": "finch-research-manager",
+    "company": "Finch Soluções",
+    "website": "www.finchsolucoes.com.br",
+    "start": "2013-11",
+    "end": "2015-07",
+    "reports_to": null,
+    "title": {
+      "pt-BR": "Gerente de Pesquisa e Inovação",
+      "en": "Research and Innovation Manager",
+      "es": "Gerente de Investigación e Innovación"
+    },
+    "work_mode": null,
+    "description": [],
+    "contribution": null,
+    "highlights": [
+      {
+        "pt-BR": "Pesquisa e desenvolvimento de técnicas e algoritmos de processamento de linguagem natural, para tarefas de extração, classificação e sumarização de textos no contexto jurídico.",
+        "en": "Research and development of techniques and algorithms aimed at natural language processing, extraction, classification and text summarization tasks within the legal context.",
+        "es": "Investigación y desarrollo de técnicas y algoritmos de procesamiento de lenguaje natural para tareas de extracción, clasificación y resumen de textos en el contexto jurídico."
+      },
+      {
+        "pt-BR": "Uso de ferramentas como R, MATLAB, Stata e SPSS, e de bibliotecas como Jama, OpenNLP e Deeplearning4j, entre outras.",
+        "en": "Use of tools such as R, MATLAB, Stata and SPSS, and libraries such as Jama, OpenNLP and Deeplearning4j, among others.",
+        "es": "Uso de herramientas como R, MATLAB, Stata y SPSS, y de bibliotecas como Jama, OpenNLP y Deeplearning4j, entre otras."
+      },
+      {
+        "pt-BR": "Uso de técnicas e abordagens de processamento distribuído com frameworks como Hadoop e Spark, ou por meio de pesquisa aplicada e desenvolvimento de novos paradigmas de distribuição de processamento (exemplo: N-Body).",
+        "en": "Use of distributed processing techniques and approaches based on frameworks such as Hadoop and Spark, or through applied research and development of new processing distribution paradigms (example: N-Body).",
+        "es": "Uso de técnicas y enfoques de procesamiento distribuido con frameworks como Hadoop y Spark, o mediante investigación aplicada y desarrollo de nuevos paradigmas de distribución del procesamiento (ejemplo: N-Body)."
+      }
+    ],
+    "source_note": null
+  },
+  {
+    "id": "jbm-technology-manager",
+    "company": "J.Bueno e Mandaliti Sociedade de Advogados",
+    "website": "www.jbmlaw.com.br",
+    "start": "2012-09",
+    "end": "2013-11",
+    "reports_to": null,
+    "title": {
+      "pt-BR": "Gerente de Tecnologia",
+      "en": "Technology Manager",
+      "es": "Gerente de Tecnología"
+    },
+    "work_mode": null,
+    "description": [],
+    "contribution": null,
+    "highlights": [
+      {
+        "pt-BR": "Gestão de projetos, coordenação de equipes e análise e desenvolvimento de novas tecnologias.",
+        "en": "Project management, team coordination and analysis and development of new technologies.",
+        "es": "Gestión de proyectos, coordinación de equipos y análisis y desarrollo de nuevas tecnologías."
+      }
+    ],
+    "source_note": null
+  },
+  {
+    "id": "jbm-technology-coordinator",
+    "company": "J.Bueno e Mandaliti Sociedade de Advogados",
+    "website": "www.jbmlaw.com.br",
+    "start": "2007-09",
+    "end": "2012-09",
+    "reports_to": null,
+    "title": {
+      "pt-BR": "Coordenador de Tecnologia",
+      "en": "Technology Coordinator",
+      "es": "Coordinador de Tecnología"
+    },
+    "work_mode": null,
+    "description": [],
+    "contribution": null,
+    "highlights": [
+      {
+        "pt-BR": "Gestão de projetos, coordenação de equipes e análise e desenvolvimento de novas tecnologias.",
+        "en": "Project management, team coordination and analysis and development of new technologies.",
+        "es": "Gestión de proyectos, coordinación de equipos y análisis y desarrollo de nuevas tecnologías."
+      }
+    ],
+    "source_note": null
+  }
+]

@@ -1,0 +1,15 @@
+% Entry point. Build one locale with (from src/):
+%   lualatex -jobname=resume-en "\def\resumelocale{en}\input{resume.tex}"
+% or simply `make` from the repository root. Default locale: pt-BR.
+\ifdefined\resumelocale\else\def\resumelocale{pt-BR}\fi
+\directlua{dofile("i18n/loader.lua") resume.init("\luaescapestring{\resumelocale}")}
+
+\documentclass{template}
+
+\begin{document}
+\input{components/header}
+\input{components/summary}
+\input{components/education}
+\input{components/experience}
+\input{components/languages}
+\end{document}
